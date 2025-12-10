@@ -1,0 +1,164 @@
+﻿/* Global Font */
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 30px;
+    box-sizing: border-box;
+}
+.pav-cen{
+    text-align:center;
+}
+
+/* Background Gradient */
+body {
+    background: linear-gradient(135deg, #4b79a1, #283e51);
+    color :bisque;
+    background-attachment: fixed;
+}
+
+/* Animated Fade In */
+.fade-in {
+    animation: fadein 1.3s ease-in-out;
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    background: rgba(0,0,0,0.5);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: hotpink;
+    backdrop-filter: blur(10px);
+}
+
+.logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo span {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.nav-links a {
+    color: #fff;
+    margin-left: 25px;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .nav-links a:hover {
+        color: #ffd369;
+    }
+
+/* Page Container */
+.page-container {
+    padding: 40px 60px;
+}
+
+/* Form Container */
+.form-box {
+    width: 450px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Form Inputs */
+input[type=text], input[type=password], input[type=email], textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    background: #4b79a1;
+    color: #fff;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+    .btn:hover {
+        background: #355070;
+    }
+
+/* Dashboard Cards */
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    width: 250px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: 0.4s;
+    animation: popUp 0.8s ease forwards;
+    cursor: pointer;
+}
+
+@keyframes popUp {
+    from {
+        transform: scale(0.6);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Card icons */
+.card img {
+    width: 70px;
+    margin-bottom: 15px;
+}
